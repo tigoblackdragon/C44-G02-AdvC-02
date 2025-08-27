@@ -1,0 +1,14 @@
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\obj\Debug\net9.0\ADV_c2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\obj\Debug\net9.0\ADV_c2.AssemblyInfoInputs.cache
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\obj\Debug\net9.0\ADV_c2.AssemblyInfo.cs
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\obj\Debug\net9.0\ADV_c2.csproj.CoreCompileInputs.cache
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\bin\Debug\net9.0\ADV_c2.exe
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\bin\Debug\net9.0\ADV_c2.deps.json
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\bin\Debug\net9.0\ADV_c2.runtimeconfig.json
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\bin\Debug\net9.0\ADV_c2.dll
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\bin\Debug\net9.0\ADV_c2.pdb
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\obj\Debug\net9.0\ADV_c2.dll
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\obj\Debug\net9.0\refint\ADV_c2.dll
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\obj\Debug\net9.0\ADV_c2.pdb
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\obj\Debug\net9.0\ADV_c2.genruntimeconfig.cache
+C:\Users\ahmed.taghyan\source\repos\ADV_c2\ADV_c2\obj\Debug\net9.0\ref\ADV_c2.dll
